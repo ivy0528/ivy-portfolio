@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例研究樣板 — Ivy Wu</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header container">
+  <div class="brand">
+    <img src="favicon.svg" alt="Ivy 標誌">
+    <strong>Ivy Wu</strong>
+  </div>
+  <nav aria-label="主選單">
+    <a href="index.html#portfolio">作品集</a>
+    <a href="index.html#about">關於</a>
+    <a href="index.html#contact">聯絡</a>
+  </nav>
+</header>
+
+<main class="container">
+  <article class="section" id="biotech">
+    <h1>生技展覽官網重設計</h1>
+    <p class="lead">以清晰的資訊結構與品牌一致性為核心，提升參展者線上報名與行前體驗。</p>
+    <div class="badges">
+      <span class="badge">角色：Web Designer / 前端</span>
+      <span class="badge">年份：2025</span>
+      <span class="badge">工具：Figma, HTML/CSS/JS</span>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="cover" style="background-image:url('https://picsum.photos/seed/biotech-hero/1200/700')"></div>
+      <div class="meta">
+        <h3 class="title">目標與挑戰</h3>
+        <p class="sub">報名流程複雜、主視覺分散、行動版體驗不佳。</p>
+        <ul>
+          <li>重構 IA：以「參觀、參展、議程」為三大導覽軸。</li>
+          <li>打造可複用的設計系統（按鈕、表單、卡片、色彩）。</li>
+          <li>優化 RWD 與可及性（對比值、鍵盤操作、ARIA）。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="cover" style="background-image:url('https://picsum.photos/seed/biotech-flow/1200/700')"></div>
+      <div class="meta">
+        <h3 class="title">設計成果</h3>
+        <p class="sub">行動裝置完成報名提升 +38%，平均停留時間 +24%。（示意）</p>
+        <div class="tags">
+          <span class="tag">RWD</span>
+          <span class="tag">Design System</span>
+          <span class="tag">Accessibility</span>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Ivy Wu.</span>
+</footer>
+
+<script>
+const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

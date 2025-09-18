@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivy Wu — 作品集 Portfolio</title>
+<meta name="description" content="Ivy Wu 的視覺設計與多媒體作品集：網站設計、品牌識別、活動視覺、節慶賀卡、企業文宣與大型海報。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Ivy Wu — 作品集 Portfolio">
+<meta property="og:description" content="網站設計、品牌識別、活動視覺、節慶賀卡、企業文宣與大型海報。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://picsum.photos/seed/ivy-og/1200/630">
+<meta name="theme-color" content="#0b0d10">
+<link rel="preload" href="styles.css" as="style">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ivy Wu",
+  "jobTitle": "Visual / Multimedia Designer",
+  "image": "https://picsum.photos/seed/ivy/300/300",
+  "url": "https://example.com",
+  "sameAs": [
+    "https://www.flickr.com/photos/201533090@N03/albums/",
+    "mailto:wu_ivy0528@hotmail.com"
+  ]
+}
+</script>
+</head>
+<body>
+<header class="header container" role="banner">
+  <div class="brand">
+    <img src="favicon.svg" alt="Ivy 標誌">
+    <strong>Ivy Wu</strong>
+  </div>
+  <nav aria-label="主選單">
+    <a href="#portfolio">作品集</a>
+    <a href="#about">關於</a>
+    <a href="#contact">聯絡</a>
+  </nav>
+</header>
+
+<main id="main" class="container" role="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="avatar" aria-hidden="true"></div>
+    <div>
+      <h1 id="hero-title">Ivy Wu</h1>
+      <div class="badges">
+        <span class="badge role">資深視覺設計師 · 25+年經驗</span>
+        <span class="badge">Web · Branding · Motion</span>
+        <span class="badge location" aria-label="所在地：台灣新竹">📍 新竹, 台灣</span>
+      </div>
+      <p class="lead" style="color:#b9c6d6;margin-top:8px">
+        擅長網站設計、企業識別（CIS）、展覽視覺與多媒體動畫，曾服務 INTEL 與生技醫療品牌。
+      </p>
+      <div class="badges" aria-label="快速連結">
+        <a class="badge" href="https://www.flickr.com/photos/201533090@N03/albums/" target="_blank" rel="noopener">Flickr 作品集</a>
+        <a class="badge" href="https://www.dailymotion.com/" target="_blank" rel="noopener">Dailymotion 短影音</a>
+        <a class="badge" href="case-study.html">案例研究樣板</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section" aria-labelledby="about-title">
+    <h2 id="about-title">About 關於我</h2>
+    <p class="lead">將複雜轉為清晰、把功能做得更優雅好用，是我對設計的堅持。善於跨團隊協作，整合策略、視覺與前端落地。</p>
+    <div class="badges">
+      <span class="badge">Adobe PS/AI/ID/PR/AE</span>
+      <span class="badge">Figma / Webflow</span>
+      <span class="badge">HTML · CSS · JS</span>
+      <span class="badge">攝影 / 影片剪輯</span>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section" aria-labelledby="portfolio-title">
+    <h2 id="portfolio-title">Portfolio 作品集</h2>
+    <p class="lead">可依「網站設計、品牌識別、活動設計、節慶賀卡、企業文宣、大型海報」分類瀏覽。</p>
+    <div class="filters" role="toolbar" aria-label="作品篩選">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+      <button class="filter-btn" data-filter="web">網站設計</button>
+      <button class="filter-btn" data-filter="branding">品牌識別</button>
+      <button class="filter-btn" data-filter="event">活動設計</button>
+      <button class="filter-btn" data-filter="card">節慶賀卡</button>
+      <button class="filter-btn" data-filter="print">企業文宣</button>
+      <button class="filter-btn" data-filter="poster">大型海報</button>
+    </div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </section>
+
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact 聯絡我</h2>
+    <p class="lead">歡迎合作洽談：<a href="mailto:wu_ivy0528@hotmail.com">wu_ivy0528@hotmail.com</a></p>
+    <hr>
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact">
+      <label class="visually-hidden" for="name">名字</label>
+      <input id="name" name="name" placeholder="您的名字" required style="width:100%;padding:12px;border-radius:10px;border:1px solid #263045;background:#0f1520;color:#e8eef5;margin-bottom:10px">
+      <label class="visually-hidden" for="email">Email</label>
+      <input id="email" type="email" name="email" placeholder="您的 Email" required style="width:100%;padding:12px;border-radius:10px;border:1px solid #263045;background:#0f1520;color:#e8eef5;margin-bottom:10px">
+      <label class="visually-hidden" for="msg">訊息</label>
+      <textarea id="msg" name="message" placeholder="想聊聊的合作方向…" rows="4" style="width:100%;padding:12px;border-radius:10px;border:1px solid #263045;background:#0f1520;color:#e8eef5;margin-bottom:10px"></textarea>
+      <button type="submit" class="filter-btn" aria-label="送出表單">送出</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Ivy Wu. All rights reserved.</span>
+  <span>Built with ♥ — <span class="kbd">HTML</span> <span class="kbd">CSS</span> <span class="kbd">JS</span></span>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

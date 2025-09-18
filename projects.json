@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "title": "生技展覽官網重設計",
+      "role": "Web Design / 前端",
+      "year": "2025",
+      "tags": [
+        "web",
+        "branding"
+      ],
+      "cover": "https://picsum.photos/seed/biotech/1200/750",
+      "caseStudy": "case-study.html#biotech"
+    },
+    {
+      "title": "INTEL 活動主視覺",
+      "role": "Event Visual / KV",
+      "year": "2024",
+      "tags": [
+        "event",
+        "poster"
+      ],
+      "cover": "https://picsum.photos/seed/intel/1200/750",
+      "link": "https://www.flickr.com/photos/201533090@N03/albums/"
+    },
+    {
+      "title": "企業識別（CIS）規劃",
+      "role": "Brand System",
+      "year": "2023",
+      "tags": [
+        "branding",
+        "print"
+      ],
+      "cover": "https://picsum.photos/seed/cis/1200/750",
+      "link": "https://www.flickr.com/photos/201533090@N03/albums/"
+    },
+    {
+      "title": "節慶賀卡設計合集",
+      "role": "Card Design",
+      "year": "2022",
+      "tags": [
+        "card",
+        "print"
+      ],
+      "cover": "https://picsum.photos/seed/cards/1200/750",
+      "link": "https://www.flickr.com/photos/201533090@N03/albums/"
+    },
+    {
+      "title": "企業文宣與型錄",
+      "role": "Brochure / DM",
+      "year": "2021",
+      "tags": [
+        "print"
+      ],
+      "cover": "https://picsum.photos/seed/brochure/1200/750",
+      "link": "https://www.flickr.com/photos/201533090@N03/albums/"
+    }
+  ]
+}
